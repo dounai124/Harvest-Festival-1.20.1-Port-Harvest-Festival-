@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "previews": [
+    {
+      "id": "pickled_cucumber",
+      "kind": "recipe",
+      "title": "合成腌黄瓜",
+      "recipeType": "shapeless",
+      "description": "黄瓜和糖放在任意两个格子即可。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/pickled_cucumber.json"
+      ],
+      "ingredients": [
+        {
+          "name": "黄瓜",
+          "count": 1,
+          "itemId": "cucumber_farming:cucumber",
+          "itemModel": "cucumber_farming:item/cucumber",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/cucumber.png"
+        },
+        {
+          "name": "糖",
+          "count": 1,
+          "itemId": "minecraft:sugar"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": {
+        "name": "腌黄瓜",
+        "count": 1,
+        "itemId": "cucumber_farming:pickled_cucumber",
+        "itemModel": "cucumber_farming:item/pickled_cucumber",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/pickled_cucumber.png"
+      }
+    },
+    {
+      "id": "tomato_sauce",
+      "kind": "recipe",
+      "title": "合成番茄酱",
+      "recipeType": "shapeless",
+      "description": "番茄酱每组最多 16 个；生存模式每吃一份返还一个碗，并获得 15 秒力量 I。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/tomato_sauce.json",
+        "src/main/java/cucumber_farming/CucumberFarming.java",
+        "src/main/java/cucumber_farming/StackableBowlFoodItem.java"
+      ],
+      "ingredients": [
+        {
+          "name": "番茄",
+          "count": 1,
+          "itemId": "cucumber_farming:tomato",
+          "itemModel": "cucumber_farming:item/tomato",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/tomato.png"
+        },
+        {
+          "name": "番茄",
+          "count": 1,
+          "itemId": "cucumber_farming:tomato",
+          "itemModel": "cucumber_farming:item/tomato",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/tomato.png"
+        },
+        {
+          "name": "番茄",
+          "count": 1,
+          "itemId": "cucumber_farming:tomato",
+          "itemModel": "cucumber_farming:item/tomato",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/tomato.png"
+        },
+        {
+          "name": "碗",
+          "count": 1,
+          "itemId": "minecraft:bowl"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": {
+        "name": "番茄酱",
+        "count": 1,
+        "itemId": "cucumber_farming:tomato_sauce",
+        "itemModel": "cucumber_farming:item/tomato_sauce",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/tomato_sauce.png"
+      }
+    },
+    {
+      "id": "corn_rice",
+      "kind": "recipe",
+      "recipeType": "shapeless",
+      "title": "合成玉米饭",
+      "description": "食用恢复 6 点饥饿值；生存模式吃完返还空碗。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/corn_rice.json",
+        "src/main/java/cucumber_farming/CucumberFarming.java",
+        "src/main/java/cucumber_farming/StackableBowlFoodItem.java"
+      ],
+      "ingredients": [
+        {
+          "name": "玉米",
+          "count": 1,
+          "itemId": "cucumber_farming:corn",
+          "itemModel": "cucumber_farming:item/corn",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/corn.png"
+        },
+        {
+          "name": "玉米",
+          "count": 1,
+          "itemId": "cucumber_farming:corn",
+          "itemModel": "cucumber_farming:item/corn",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/corn.png"
+        },
+        {
+          "name": "玉米",
+          "count": 1,
+          "itemId": "cucumber_farming:corn",
+          "itemModel": "cucumber_farming:item/corn",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/corn.png"
+        },
+        {
+          "name": "碗",
+          "count": 1,
+          "itemId": "minecraft:bowl"
+        },
+        {
+          "name": "胡萝卜",
+          "count": 1,
+          "itemId": "minecraft:carrot"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": {
+        "name": "玉米饭",
+        "count": 1,
+        "itemId": "cucumber_farming:corn_rice",
+        "itemModel": "cucumber_farming:item/corn_rice",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/cornflakes.png"
+      }
+    },
+    {
+      "id": "watering_can",
+      "kind": "recipe",
+      "recipeType": "shapeless",
+      "title": "合成水壶",
+      "description": "生存模式满壶可浇 50 格，静止水源可补满；创造模式不耗水，持壶右键当季成熟作物可采收。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/watering_can.json",
+        "src/main/java/cucumber_farming/WateringCanItem.java"
+      ],
+      "ingredients": [
+        {
+          "name": "铁锭",
+          "count": 1,
+          "itemId": "minecraft:iron_ingot"
+        },
+        {
+          "name": "铁锭",
+          "count": 1,
+          "itemId": "minecraft:iron_ingot"
+        },
+        {
+          "name": "铁锭",
+          "count": 1,
+          "itemId": "minecraft:iron_ingot"
+        },
+        {
+          "name": "水桶",
+          "count": 1,
+          "itemId": "minecraft:water_bucket"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": {
+        "name": "水壶",
+        "count": 1,
+        "itemId": "cucumber_farming:watering_can",
+        "itemModel": "cucumber_farming:item/watering_can",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/watering_can.png"
+      }
+    },
+    {
+      "id": "turnip_pickled",
+      "kind": "recipe",
+      "recipeType": "shapeless",
+      "title": "合成腌萝卜",
+      "description": "两份芜菁无序合成。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/turnip_pickled.json"
+      ],
+      "ingredients": [
+        {
+          "name": "芜菁",
+          "count": 1,
+          "itemId": "cucumber_farming:turnip",
+          "itemModel": "cucumber_farming:item/turnip",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/turnip.png"
+        },
+        {
+          "name": "芜菁",
+          "count": 1,
+          "itemId": "cucumber_farming:turnip",
+          "itemModel": "cucumber_farming:item/turnip",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/turnip.png"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": {
+        "name": "腌萝卜",
+        "count": 1,
+        "itemId": "cucumber_farming:turnip_pickled",
+        "itemModel": "cucumber_farming:item/turnip_pickled",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/turnip_pickedled.png"
+      }
+    },
+    {
+      "id": "green_pepper_slice",
+      "kind": "recipe",
+      "recipeType": "shapeless",
+      "title": "切青椒片",
+      "description": "一份青椒可切成四片。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/green_pepper_slice.json"
+      ],
+      "ingredients": [
+        {
+          "name": "青椒",
+          "count": 1,
+          "itemId": "cucumber_farming:green_pepper",
+          "itemModel": "cucumber_farming:item/green_pepper",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper.png"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "result": {
+        "name": "青椒片",
+        "count": 4,
+        "itemId": "cucumber_farming:green_pepper_slice",
+        "itemModel": "cucumber_farming:item/green_pepper_slice",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper_slice.png"
+      }
+    },
+    {
+      "id": "green_pepper_stir_fry",
+      "kind": "recipe",
+      "recipeType": "shapeless",
+      "title": "合成青椒炒肉",
+      "description": "以生猪排和熟牛肉为例；两份肉可混用，材料见使用说明。",
+      "sourcePaths": [
+        "src/main/resources/data/cucumber_farming/recipes/green_pepper_stir_fry.json",
+        "src/main/resources/data/cucumber_farming/tags/items/stir_fry_meats.json"
+      ],
+      "ingredients": [
+        {
+          "name": "青椒",
+          "count": 1,
+          "itemId": "cucumber_farming:green_pepper",
+          "itemModel": "cucumber_farming:item/green_pepper",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper.png"
+        },
+        {
+          "name": "青椒",
+          "count": 1,
+          "itemId": "cucumber_farming:green_pepper",
+          "itemModel": "cucumber_farming:item/green_pepper",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper.png"
+        },
+        {
+          "name": "青椒",
+          "count": 1,
+          "itemId": "cucumber_farming:green_pepper",
+          "itemModel": "cucumber_farming:item/green_pepper",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper.png"
+        },
+        {
+          "name": "青椒",
+          "count": 1,
+          "itemId": "cucumber_farming:green_pepper",
+          "itemModel": "cucumber_farming:item/green_pepper",
+          "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper.png"
+        },
+        {
+          "name": "碗",
+          "count": 1,
+          "itemId": "minecraft:bowl"
+        },
+        {
+          "name": "生猪排",
+          "count": 1,
+          "itemId": "minecraft:porkchop"
+        },
+        {
+          "name": "牛排",
+          "count": 1,
+          "itemId": "minecraft:cooked_beef"
+        },
+        null,
+        null
+      ],
+      "result": {
+        "name": "青椒炒肉",
+        "count": 1,
+        "itemId": "cucumber_farming:green_pepper_stir_fry",
+        "itemModel": "cucumber_farming:item/green_pepper_stir_fry",
+        "texturePath": "src/main/resources/assets/cucumber_farming/textures/item/green_pepper_stir_fry.png"
+      }
+    },
+    {
+      "id": "money_commands",
+      "kind": "command",
+      "title": "管理员设置金币",
+      "sourcePaths": [
+        "src/main/java/cucumber_farming/HarvestEconomy.java",
+        "src/main/resources/assets/cucumber_farming/lang/zh_cn.json"
+      ],
+      "commands": [
+        {
+          "command": "/money set 1000",
+          "response": "当前余额：1000 金币。"
+        },
+        {
+          "command": "/money set 0",
+          "response": "当前余额：0 金币。"
+        }
+      ]
+    }
+  ]
+}
